@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Audio Department Inventory Management — BAPS Swaminarayan Sanskrit Mahavidyalay, Sarangpur" />
+  <title>Audio Department Inventory | BAPS Swaminarayan Sanskrit Mahavidyalay</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark brand-mark-logo"><img src="assets/logo.png" alt="BAPS Swaminarayan Sanskrit Mahavidyalay logo" /></div>
+        <div class="brand-inst">BAPS SWAMINARAYAN<br />SANSKRIT MAHAVIDYALAY</div>
+        <div class="brand-dept">AUDIO DEPARTMENT INVENTORY MANAGEMENT</div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-route="dashboard"><span class="ico">📊</span> Dashboard</a>
+        <a href="#/inventory" data-route="inventory"><span class="ico">📦</span> All Inventory</a>
+        <a href="#/add" data-route="add"><span class="ico">➕</span> Add New Item</a>
+        <a href="#/categories" data-route="categories"><span class="ico">🏷️</span> Categories</a>
+        <a href="#/locations" data-route="locations"><span class="ico">📍</span> Locations</a>
+        <a href="#/reports" data-route="reports"><span class="ico">🖨️</span> Reports &amp; Export</a>
+        <a href="#/backup" data-route="backup"><span class="ico">💾</span> Backup &amp; Restore</a>
+        <a href="#/settings" data-route="settings"><span class="ico">⚙️</span> Settings</a>
+      </nav>
+      <div class="sidebar-foot">Data is saved in this browser. Take a backup regularly.</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="btn btn-ghost menu-btn" id="menu-btn" aria-label="Open menu">☰</button>
+        <img class="topbar-logo" src="assets/logo.png" alt="BAPS Swaminarayan Sanskrit Mahavidyalay logo" />
+        <div>
+          <div class="topbar-title">Audio Department Inventory</div>
+          <div class="topbar-sub">BAPS Swaminarayan Sanskrit Mahavidyalay, Sarangpur</div>
+        </div>
+        <div class="topbar-right">
+          <span class="date-chip" id="today-chip"></span>
+          <a class="btn btn-primary btn-sm" href="#/add">＋ Quick Add</a>
+        </div>
+      </header>
+      <main class="content" id="view" role="main"></main>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toasts" aria-live="polite"></div>
+  <div id="print-area"></div>
+
+  <script src="src/store.js"></script>
+  <script src="src/app.js"></script>
+  <script src="src/forms.js"></script>
+  <script src="src/admin.js"></script>
+  <script src="src/reports.js"></script>
+</body>
+</html>
